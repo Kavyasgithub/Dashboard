@@ -304,8 +304,5 @@ This project is open source and available for learning purposes.
 
 ## 👨‍💻 Author
 
-Built with ❤️ as a demonstration of modern full-stack development practices.
+Built By Kavya Sharma
 
----
-
-**Happy Coding! 🎉**
